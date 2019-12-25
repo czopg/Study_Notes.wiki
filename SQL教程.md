@@ -1,6 +1,4 @@
 * * *
-[TOC]
-* * *
 
 SQL就是访问和处理关系数据库的计算机标准语言。
 NoSQL数据库，也就是非SQL的数据库，包括MongoDB、Cassandra、Dynamo等等，它们都不是关系数据库。
